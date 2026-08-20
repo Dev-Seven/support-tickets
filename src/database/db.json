@@ -1,0 +1,13 @@
+{
+    "tickets": [
+        {
+            "id":"631c272b-9f1a-47bd-8284-6aa0942874f5",
+            "equipment":"computador",
+            "description":"computador não liga",
+            "user_name":"Patrick",
+            "status":"open",
+            "createdAt":"2026-08-19T01:22:27.567Z",
+            "updatedAt":"2026-08-19T01:22:27.567Z"
+        }
+    ]
+}
