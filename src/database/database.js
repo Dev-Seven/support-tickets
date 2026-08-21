@@ -46,4 +46,9 @@ export class Database {
         this.#persist();
     }
 
+    select (table) {
+        // Retorna os registros da tabela especificada. Se a tabela não existir, retorna um array vazio.
+        return this.#database[table] ?? [];
+    }
+
 }
