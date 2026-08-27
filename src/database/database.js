@@ -49,7 +49,17 @@ export class Database {
     // Método para selecionar registros de uma tabela específica do banco de dados.
     select (table, filters) {
         // Retorna os registros da tabela especificada. Se a tabela não existir, retorna um array vazio.
-        return this.#database[table] ?? [];
+        let data = this.#database[table] ?? [];
+
+        // Se filtros forem fornecidos, aplica-os aos dados.
+        if (filters) {
+            data = data.filter(item => {
+                // Verifica se todos os filtros correspondem aos valores dos registros.
+                return Object.keys(filters).every(key => item[key] === filters[key]);
+            });
+        }
+        console.log('Data selecionada:', data); // Log para depuração, mostrando os dados selecionados após a aplicação dos filtros.
+        return data;
     }
 
 }
