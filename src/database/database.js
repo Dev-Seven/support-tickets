@@ -46,7 +46,8 @@ export class Database {
         this.#persist();
     }
 
-    select (table) {
+    // Método para selecionar registros de uma tabela específica do banco de dados.
+    select (table, filters) {
         // Retorna os registros da tabela especificada. Se a tabela não existir, retorna um array vazio.
         return this.#database[table] ?? [];
     }
